@@ -1,0 +1,40 @@
+employee-salary-service/
+├── .idea/
+├── .mvn/
+├── src/
+│   ├── main/
+│   │   ├── java/
+│   │   │   └── com/
+│   │   │       └── example/
+│   │   │           └── employeesalary/
+│   │   │               ├── api/
+│   │   │               │   ├── dto/
+│   │   │               │   │   ├── EmployeeProfileDto.java
+│   │   │               │   │   ├── GoogleLoginRequestDto.java
+│   │   │               │   │   ├── LoginRequestDto.java
+│   │   │               │   │   ├── LoginResponseDto.java
+│   │   │               │   │   └── SalaryPaymentDto.java
+│   │   │               │   ├── ApiExceptionHandler.java
+│   │   │               │   ├── AuthController.java
+│   │   │               │   └── SalaryController.java
+│   │   │               ├── employee/
+│   │   │               │   ├── Employee.java
+│   │   │               │   ├── EmployeeRepository.java
+│   │   │               │   └── EmployeeService.java
+│   │   │               ├── salary/
+│   │   │               │   ├── PdfService.java
+│   │   │               │   ├── SalaryHistoryService.java
+│   │   │               │   ├── SalaryPayment.java
+│   │   │               │   └── SalaryPaymentRepository.java
+│   │   │               ├── security/
+│   │   │               │   ├── AuthenticatedEmployee.java
+│   │   │               │   ├── JwtAuthenticationFilter.java
+│   │   │               │   ├── JwtService.java
+│   │   │               │   └── SecurityConfig.java
+│   │   │               └── EmployeeSalaryServiceApplication.java
+│   │   └── resources/
+│   │       ├── static/
+│   │       ├── templates/
+│   │       └── application.properties
+│   └── test/
+└── pom.xml
